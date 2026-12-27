@@ -1,0 +1,13 @@
+{
+  "vertex": "minecraftmobilevr:lens",
+  "fragment": "minecraftmobilevr:lens",
+  "samplers": [ { "name": "Sampler0" } ],
+  "uniforms": [
+    { "name": "Curve", "type": "float", "count": 1, "values": [ 0.24 ] },
+    { "name": "Aspect", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "Border", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "Round", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "Vivid", "type": "float", "count": 1, "values": [ 0.35 ] },
+    { "name": "Sharp", "type": "float", "count": 1, "values": [ 0.4 ] }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "key.categories.minecraftmobilevr": "Minecraft Mobile VR",
+  "key.minecraftmobilevr.hands": "Toggle hand tracking (experimental)",
+  "key.minecraftmobilevr.recenter": "Recenter head / camera",
+  "key.minecraftmobilevr.toggle_head": "Toggle mouse / head tracking",
+  "key.minecraftmobilevr.hybrid": "Hybrid mode + UDP reconnect",
+  "message.minecraftmobilevr.mode.mouse": "Look: mouse",
+  "message.minecraftmobilevr.mode.head": "Look: head tracking",
+  "message.minecraftmobilevr.mode.hybrid": "Look: hybrid (reconnected)",
+  "message.minecraftmobilevr.recenter": "Camera recentered",
+  "message.minecraftmobilevr.hands_on": "Hand tracking ON",
+  "message.minecraftmobilevr.hands_off": "Hand tracking OFF",
+  "key.minecraftmobilevr.menu": "Open easy VR menu",
+  "message.minecraftmobilevr.egg.preset": "§a✔ DhaaankMK's secret preset applied! (control: mouse only, press F9 for head)",
+  "message.minecraftmobilevr.egg.hello": "§aYou found a secret! Minecraft Mobile VR, made by DhaaankMK."
+}

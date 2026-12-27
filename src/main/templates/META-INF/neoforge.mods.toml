@@ -1,0 +1,42 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="DhaaankMK"
+displayURL="https://github.com/DhaaankMK/Minecraft-Mobile-VR"
+credits="Criado por DhaaankMK"
+logoFile="logo.png"
+logoBlur=true
+description='''
+§aSeu celular vira um óculos VR para o Minecraft.§r
+
+§2•§r Tela dividida com correção de lente, inclusive inventário e HUD
+§2•§r Head tracking pelo app DhaaankMK-VR
+§2•§r Cabeça + mouse na mesma direção
+§2•§r Preset pronto para Shinecon G10
+
+§a/vr§r ou §aF6§r menu   §aF8§r olhar para frente   §aF9§r mouse/cabeça
+
+§7Só no cliente. Projeto de fã, sem ligação com Mojang ou Microsoft.§r
+'''
+
+[[mixins]]
+config="${mod_id}.mixins.json"
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
