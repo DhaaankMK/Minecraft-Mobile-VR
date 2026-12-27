@@ -69,4 +69,4 @@ Sem o app, o mod funciona com a tela dividida e o controle pelo mouse.
 
 Protegido pela **DhaaankMK Proprietary License (DUMP-L)** — **não é open source**: o código fica visível apenas para análise. Você pode baixar e usar para uso pessoal; não pode modificar, republicar em outro nome, remover os créditos nem vender/monetizar. Termos completos no arquivo [LICENSE](LICENSE) do repositório. © 2026 DhaaankMK.
 
-Partes do código e dos textos foram feitas com assistência de IA (Claude). Projeto de fã de **DhaaankMK**. NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
+# Partes do código e dos textos foram feitas com assistência de IA (Claude). Projeto de fã de **DhaaankMK**. NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
